@@ -551,24 +551,9 @@ STEPS ↓
   border-radius: .25;  
   border-width: 1px;   
 }
-steps__img--container {
-padding: 20px;
-  height: auto;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  border-radius: 9999px;
-  border-width: 1px;
-  padding: 1.25;
- text-align: center;
- justify-content: space-around;
-}
 
-#feature__row {
- display: flex;
- align-items: flex-start;
- gap: 16px;
-}
+
+
 
 .section__title {
     font-weight: 700;
@@ -584,8 +569,8 @@ padding: 20px;
     color: #6415ff;
     font: 16px;
 }
-    
-h5 {
+ .section__title {   
+
     color: #6415ff;
     font: 16px inter,system-ui;    
     text-transform: uppercase;
